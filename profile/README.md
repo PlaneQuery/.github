@@ -1,1 +1,1 @@
-## [PlaneQuery.com](https://www.planequery.com/) provides a SQL interface to 2+ years of ADS-B message data starting from 01/01/2024. Data is provided by [ADSB.lol](https://www.adsb.lol/) under Open Database License.
+## [PlaneQuery.com](https://www.planequery.com/) provides a SQL interface to ADS-B and flight data since 2024-01-01. ADS-B data is provided by [ADSB.lol](https://www.adsb.lol/) under [Open Database License](https://opendatacommons.org/licenses/odbl/summary/).
